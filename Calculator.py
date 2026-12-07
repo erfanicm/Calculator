@@ -3,7 +3,7 @@
 print("Welecome to calculator!")
 
 Operator_list = ["+","-","*","/"]
-Operator = str(input(f"Please select an operator: {Operator_list}"))
+Operator = str(input(f"Please select an operator: {Operator_list} :"))
 
 while Operator != Operator_list :
     print("You made a mistake please select again")
@@ -27,3 +27,15 @@ while type(Number2) != int :
 if type(Number2) == int :
     iNumber2 = int(Number2)
 
+if Operator == "+":
+    result = {iNumber1} + {iNumber2}
+    print(f" {iNumber1} + {iNumber2} = {result}")
+elif Operator == "-":
+    result = {iNumber1} - {iNumber2}
+    print(f" {iNumber1} - {iNumber2} = {result}")
+elif Operator == "*":
+    result = {iNumber1} * {iNumber2}
+    print(f" {iNumber1} * {iNumber2} = {result}")
+elif Operator == "/":
+    result = {iNumber1} / {iNumber2}
+    print(f" {iNumber1} / {iNumber2} = {result}")
