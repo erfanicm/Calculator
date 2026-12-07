@@ -18,3 +18,12 @@ while type(Number1) != int :
 if type(Number1) == int :
     iNumber1 = int(Number1)
 
+Number2 = input("Please enter number 2: ")
+
+while type(Number2) != int :
+    print("You made a mistake please enter again")
+    Number1 = input("Please enter number 2: ")
+
+if type(Number2) == int :
+    iNumber2 = int(Number2)
+
